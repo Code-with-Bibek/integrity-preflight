@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "integrity-preflight"
+version = "0.1.0"
+description = "Offline competition integrity preflight: dataset leakage audit, sealed-truth commitment, feedback budget and provenance ledger for small datathon organisers."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = []
+[project.scripts]
+integrity-preflight = "integrity_preflight.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
